@@ -6,11 +6,11 @@ import os
 from datetime import datetime
 
 # ================== CONFIGURAÇÕES ==================
-TOKEN = "COLE_SEU_TOKEN_AQUI"
+TOKEN = "8963077145:AAF_oMlk4chyIQbst_3CH7u1pwttWG1Y7o0"
 CHANNEL_ID = "@achadinhosshopeepremiumac"
 
-AFFILIATE_APP_ID = "COLE_SEU_APP_ID_AQUI"
-AFFILIATE_SECRET = "COLE_SEU_SECRET_AQUI"
+AFFILIATE_APP_ID = "18379321188"
+AFFILIATE_SECRET = "5AAVSPZUUFFDNHC3LNUMQ2D4R5FEQESW"
 
 KEYWORDS = ["fone bluetooth", "carregador", "powerbank", "mouse sem fio", "teclado", "suporte celular", "ventilador"]
 
